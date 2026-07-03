@@ -1,2 +1,1 @@
-# Prompt Engineering
-Master the art of speaking to LLMs. Covers Zero-shot, Few-shot, Chain of Thought, and ReAct.
+# 🛑 This file is deprecated.\n\nTo provide a better experience for fresh users, all theoretical explanations have been deeply integrated into the `.ipynb` notebook in this folder. \n\n**Please open the `.ipynb` file to view the all-in-one textbook tutorial and code.**
