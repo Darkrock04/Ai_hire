@@ -17,7 +17,7 @@ def get_llm() -> BaseChatModel:
     # -----------------------------------------------------------------
     # MODEL NAMES (Change these strings to swap models)
     # -----------------------------------------------------------------
-    NVIDIA_MODEL = "nvidia/nemotron-3-super-120b-a12b"        # <-- Change this for NVIDIA
+    NVIDIA_MODEL = "meta/llama-3.1-70b-instruct"        # <-- Change this for NVIDIA
     SELF_HOSTED_MODEL = "qwen2.5:14b"                    # <-- Change this for Self-Hosted
 
     active_provider = os.getenv("ACTIVE_CHAT_PROVIDER", "nvidia")
